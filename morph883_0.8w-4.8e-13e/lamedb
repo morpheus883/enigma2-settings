@@ -324,9 +324,6 @@ transponders
 00823187:0000:0000
 	s 12679000:7200000:0:3:130:2:0:1:2:0:2
 /
-00822bd3:03e9:0002
-	s 11219000:33000000:0:2:130:2:0:1:2:0:2:1:0:1
-/
 0082ad63:4321:00eb
 	s 11619000:7200000:1:3:130:2:0:1:2:0:2
 /
@@ -411,8 +408,8 @@ transponders
 008231a2:0000:0000
 	s 12706000:7200000:0:3:130:2:0:1:2:0:2
 /
-0082ab35:0000:0000
-	s 11061000:8022000:1:0:130:2:0:1:2:0:2
+0082ab36:0000:0000
+	s 11062000:7200000:1:3:130:2:0:1:2:0:2
 /
 0082abbb:00a0:0000
 	s 11195000:8022000:1:0:130:2:0:1:2:0:2
@@ -422,9 +419,6 @@ transponders
 /
 0082abb2:0000:0001
 	s 11186000:8022000:1:7:130:2:0:1:2:0:2
-/
-00822a73:0001:ffff
-	s 10867000:7200000:0:3:130:2:0:1:2:0:2
 /
 0082aa42:0001:0001
 	s 10818000:3674000:1:3:130:2:0:1:2:0:2
@@ -471,9 +465,6 @@ transponders
 00822a61:0000:0000
 	s 10849000:7200000:0:3:130:2:0:1:2:0:2
 /
-00822b33:4321:00eb
-	s 11059000:7200000:0:3:130:2:0:1:2:0:2
-/
 0082b130:0001:ffff
 	s 12592000:7200000:1:3:130:2:0:1:2:0:2
 /
@@ -519,12 +510,6 @@ transponders
 00822b33:0001:ffff
 	s 11059000:7200000:0:3:130:2:0:1:2:0:2
 /
-00822b53:0001:ffff
-	s 11091000:7200000:0:3:130:2:0:1:2:0:2
-/
-00822a3b:0064:ffff
-	s 10811000:7200000:0:3:130:2:0:1:2:0:2
-/
 0082ad6c:00a0:0000
 	s 11628000:8022000:1:0:130:2:0:1:2:0:2
 /
@@ -539,6 +524,18 @@ transponders
 /
 00822bd3:03e9:0001
 	s 11219000:33000000:0:7:130:2:0:1:2:0:2:1:0:1
+/
+00822dae:0001:ffff
+	s 11694000:7200000:0:3:130:2:0:1:2:0:2
+/
+0082ac35:0bb8:0001
+	s 11317000:33000000:1:7:130:2:0:1:2:0:2:2:0:1
+/
+0082ac35:07d6:0001
+	s 11317000:33000000:1:7:130:2:0:1:2:0:2:1:0:1
+/
+00822b33:4321:00eb
+	s 11059000:7200000:0:3:130:2:0:1:2:0:2
 /
 00300000:0006:0056
 	s 11996000:27500000:0:3:48:2:0
@@ -836,6 +833,9 @@ fff82f89:004e:0046
 /
 fff8acec:0000:0001
 	s 11500000:7200000:1:3:-8:2:0:1:2:0:2
+/
+fff8af29:0005:0001
+	s 12073000:28000000:1:5:-8:2:0
 /
 end
 services
@@ -5672,15 +5672,6 @@ p:Telespazio
 07d3:00822d06:03eb:0002:12:0
 dn2-sgp-HVS-3
 p:MyServiceProvider
-0320:0082ac35:07d5:0002:1:0
-SERVICE IP/MAC NOTIFICATION
-p:MyIntProvider,f:1
-07d4:0082ac35:07d5:0002:12:0
-HVS-4 Pry DN1
-p:MyServiceProvider
-07d5:0082ac35:07d5:0002:12:0
-HVS-4 Bck DN2 (SGB - H5)
-p:EUMETSATServer2
 0320:0082acce:03ea:0002:1:0
 SERVICE IP/MAC NOTIFICATION
 p:MyIntProvider,f:1
@@ -5936,7 +5927,7 @@ p:Live Images,f:1
 0001:008231a2:0000:0000:25:0
 MCR 005 MAIN
 p:SES,f:1
-0001:0082ab35:0000:0000:1:0
+0001:0082ab36:0000:0000:1:0
 ITA 415 UEL LP M 15 MAIN
 p:Live Images,f:1
 0001:0082abbb:00a0:0000:1:0
@@ -5963,9 +5954,6 @@ p:Service Provider,f:1
 7531:0082b127:0001:0001:1:0
 ISU FS Shenzhen
 p:GlobeCast UK,f:1
-0001:00822dae:0000:0000:25:0
-ENC 7
-p:,f:1
 0001:00822d7f:0001:ffff:1:0
 ITA 560 157 d9
 p:LIVESAT,f:1
@@ -6044,9 +6032,6 @@ p:GlobeCast UK,f:1
 0001:0082aa45:0000:0001:25:0
 BWF WF-A C1 BISS-1
 p:Globecast Asia,f:1
-0001:00822b33:0001:ffff:1:0
-E-458 FEED 1
-p:Service Provider,f:1
 0001:0082ad6c:00a0:0000:1:0
 UKI1980-B1-M-M6
 p:BT,f:1
@@ -6074,6 +6059,27 @@ p:MyServiceProvider
 07d1:00822bd3:03e9:0001:12:0
 dn2-sgp-HVS-1
 p:MyServiceProvider
+0001:00822dae:0001:ffff:1:0
+ILT20 B leage
+p:Service Provider,f:1
+07d6:0082ac35:07d6:0001:12:0
+HVS-6 Pry DN1
+p:MyServiceProvider
+0001:0082ac35:07d6:0001:12:0
+BasicDR
+p:MyServiceProvider
+0320:0082ac35:07d6:0001:1:0
+SERVICE IP/MAC NOTIFICATION
+p:MyIntProvider,f:1
+07d4:0082ac35:07d6:0001:12:0
+HVS-4 Pry DN1
+p:MyServiceProvider
+07d5:0082ac35:07d6:0001:12:0
+HVS-4 Bck DN2 (SGB - H5)
+p:EUMETSATServer2
+0001:00822b33:4321:00eb:25:0
+IMG 1 EU
+p:Eurovision Services,f:1
 0fa0:00300000:0006:0056:1:0
 TVN Chile Nordic
 p:SES ASTRA,f:1
@@ -7538,6 +7544,9 @@ p:M7,f:1
 75be:0e080000:02bd:0600:1:0
 Film+.
 p:M7,f:1
+7595:0e080000:02bd:0600:1:0
+Galaxy4
+p:M7,f:1
 0401:0e080000:000c:0001:1:0
 Music Channel
 p:DigiTV,f:1
@@ -8990,6 +8999,9 @@ p:M7,f:1
 79a9:0e080000:02c7:0600:1:0
 Duna World / M4 Sport+ SVT
 p:M7,f:1
+797d:0e080000:02c7:0600:1:0
+Film4
+p:M7,f:1
 1cf3:0e080000:0019:0046:1:0
 Blue Hustler
 p:Telenor,f:1
@@ -9803,6 +9815,12 @@ p:M7,f:1
 7aab:fff80000:02cc:0600:1:0
 AMC CE
 p:M7,f:1
+7aae:fff80000:02cc:0600:1:0
+Film+ CZE
+p:M7 Group,f:1
+7ab0:fff80000:02cc:0600:1:0
+Film+ CZE
+p:M7 Group,f:1
 1b64:fff80000:0af7:00bb:22:0
 Disney Junior
 p:Slovak Telekom,f:1
@@ -10355,6 +10373,60 @@ p:SLQ-002,f:1
 0001:fff8acec:0000:0001:25:0
 26-28 handball
 p:TV 2 Norway,f:1
+1004:fff8af29:0005:0001:1:0
+Discovery HU
+p:DIGI HU,f:1
+0a14:fff8af29:0005:0001:1:0
+ID Investigation Discovery
+p:DIGI HU,f:1
+0618:fff8af29:0005:0001:1:0
+M1
+p:DIGI HU,f:1
+0a1e:fff8af29:0005:0001:1:0
+Eurosport 2 HU
+p:DIGI HU,f:1
+0d20:fff8af29:0005:0001:1:0
+Duna
+p:DIGI HU,f:1
+0a28:fff8af29:0005:0001:1:0
+Viasat Explore HU
+p:DIGI HU,f:1
+0a32:fff8af29:0005:0001:1:0
+Sport 1 Hungary
+p:DIGI HU,f:1
+0a3c:fff8af29:0005:0001:1:0
+Sport 2 Hungary
+p:DIGI HU,f:1
+0a46:fff8af29:0005:0001:1:0
+HBO 2 Central Europe
+p:DIGI HU,f:1
+0c4e:fff8af29:0005:0001:1:0
+Fashion TV
+p:DIGI HU,f:1
+0a64:fff8af29:0005:0001:1:0
+HBO HU
+p:DIGI HU,f:1
+056e:fff8af29:0005:0001:1:0
+Minimax HU
+p:DIGI HU,f:1
+0a6e:fff8af29:0005:0001:1:0
+Travel Channel
+p:DIGI HU,f:1
+0b77:fff8af29:0005:0001:1:0
+Spektrum Home
+p:DIGI HU,f:1
+0a8c:fff8af29:0005:0001:1:0
+M2/Petőfi TV
+p:DIGI HU,f:1
+0e60:fff8af29:0005:0001:2:0
+Petofi Radio
+p:DIGI HU
+0e6a:fff8af29:0005:0001:2:0
+Kossuth Radio
+p:DIGI HU
+0e74:fff8af29:0005:0001:2:0
+Bartok Radio
+p:DIGI HU
 end
 === Compiled with Morpheus883's scripts ===
 Author: Morpheus883, 2026
